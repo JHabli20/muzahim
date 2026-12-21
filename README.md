@@ -13,7 +13,17 @@
 A free app and website for one TikTok LIVE creator agency in Cairo, in Arabic and English. Any adult creator can use the public tools. Creators the team accepts get a member area with their figures, levels and reports. I designed it, built it and ship it at Devign LLC.
 
 > [!NOTE]
-> The source is private because it is client work. This page covers what the product does and how I build and release it.
+> The source is private because it is client work. This page covers what the product does and how I build and release it. I am happy to walk through it on a call.
+
+### At a glance
+
+| | |
+|---|---|
+| **Problem** | A Cairo creator agency needed one place for its creators: tools, guides, applications and their monthly figures. |
+| **What I built** | A custom Arabic-first app and website with free public tools and a member area. |
+| **Result** | Live on iOS and Android, in Arabic and English, light and dark. |
+| **My role** | Designed, built and ship it end to end, including store releases. |
+| **Stack** | React Native, Expo, TypeScript, Laravel 12, MariaDB |
 
 <table align="center">
   <tr>
@@ -96,3 +106,5 @@ Weekly and monthly performance reports can be written with AI help for members w
 <p align="center">
   <sub>Built by <a href="https://www.linkedin.com/in/jad-habli/">Jad Habli</a> · <a href="https://github.com/JHabli20">More work</a></sub>
 </p>
+
+<p align="center"><sub>Independent work for TikTok LIVE agencies. Not affiliated with or endorsed by TikTok.</sub></p>
